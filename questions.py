@@ -9,23 +9,23 @@ MODE_INFO = [
 REACTIONS = {
     "low": {
         "text": "🐕 У Лафайета сегодня дессерт в виде твоей ножки",
-        "image": "images/у лафайета сегодня дессерт в виде твоей ножки.jpg"
+        "image": "у лафайета сегодня дессерт в виде твоей ножки.jpg"
     },
     "mid": {
         "text": "🐕 Лафайет облизывается у твоей ноги",
-        "image": "images/лафайет у твоей ноги.jpg"
+        "image": "лафайет у твоей ноги.jpg"
     },
     "high": {
         "text": "🐕 Лафайет дышит в спину",
-        "image": "images/лафайет дышит в спину.jpg"
+        "image": "лафайет дышит в спину.jpg"
     },
     "perfect": {
         "text": "🐕 Лафайет потерял твой след",
-        "image": "images/Лафайет.jpg"
+        "image": "Лафайет.jpg"
     }
 }
 
-# 3. БАЗА ВСЕХ 20 ПЕРСОНАЖЕЙ С КАДРАМИ ИЗ ПАПКИ images/
+# 3. БАЗА ВСЕХ 20 ПЕРСОНАЖЕЙ С КАДРАМИ ИЗ ПАПКИ 
 CHARACTERS = [
     # --- VIP (5 персонажей) ---
     {
@@ -33,35 +33,35 @@ CHARACTERS = [
         "answers": ["герцогиня", "дюшес"],
         "display_answer": "Герцогиня",
         "group": "vip",
-        "image": "images/Герцогиня.jpg"
+        "image": "Герцогиня.jpg"
     },
     {
         "question": "Рыжий уличный кот, помогающий котятам вернуться.",
         "answers": ["томас", "томас о'мэлли", "томас омелли", "о'мэлли", "омелли", "томас о мэлли"],
         "display_answer": "Томас (О'Мэлли)",
         "group": "vip",
-        "image": "images/Томас.jpg"
+        "image": "Томас.jpg"
     },
     {
         "question": "Белая кошечка с розовым бантиком, певица.",
         "answers": ["мари", "мэри"],
         "display_answer": "Мари",
         "group": "vip",
-        "image": "images/Мари.jpg"
+        "image": "Мари.jpg"
     },
     {
         "question": "Рыжий котенок-художник с голубым бантиком.",
         "answers": ["тулуз"],
         "display_answer": "Тулуз",
         "group": "vip",
-        "image": "images/Тулуз.jpg"
+        "image": "Тулуз.jpg"
     },
     {
         "question": "Серый котенок-пианист с красной ленточкой.",
         "answers": ["берлиоз"],
         "display_answer": "Берлиоз",
         "group": "vip",
-        "image": "images/Берлиоз.jpg"
+        "image": "Берлиоз.jpg"
     },
 
     # --- ДОБАВЛЯЮТСЯ В РЕЖИМ "ЛАЙТ" (+8 персонажей = 13) ---
@@ -70,56 +70,56 @@ CHARACTERS = [
         "answers": ["аделаида", "мадам аделаида"],
         "display_answer": "Аделаида",
         "group": "light",
-        "image": "images/Мадам Аделаида.jpg"
+        "image": "Мадам Аделаида.jpg"
     },
     {
         "question": "Храбрый мышонок в красном свитере, друг котов.",
         "answers": ["рокфор"],
         "display_answer": "Рокфор",
         "group": "light",
-        "image": "images/Рокфор.jpg"
+        "image": "Рокфор.jpg"
     },
     {
         "question": "Пожилой рассеянный адвокат, старый друг мадам.",
         "answers": ["жорж", "джордж"],
         "display_answer": "Жорж",
         "group": "light",
-        "image": "images/Жорж.jpg"
+        "image": "Жорж.jpg"
     },
     {
         "question": "Добрая кобыла из конюшни, ненавидящая дворецкого.",
         "answers": ["фру-фру", "фру фру", "фруфру"],
         "display_answer": "Фру-Фру",
         "group": "light",
-        "image": "images/Фру-фру.jpg"
+        "image": "Фру-фру.jpg"
     },
     {
         "question": "Главный деревенский пёс-ищейка, считающий себя командиром.",
         "answers": ["наполеон"],
         "display_answer": "Наполеон",
         "group": "light",
-        "image": "images/Наполеон.jpg"
+        "image": "Наполеон.jpg"
     },
     {
         "question": "Второй деревенский пёс, напарник главного ищейки.",
         "answers": ["лафайет", "лафает"],
         "display_answer": "Лафайет",
         "group": "light",
-        "image": "images/Лафайет.jpg"
+        "image": "Лафайет.jpg"
     },
     {
         "question": "Английская гусыня в чепчике, сестра Амелии.",
         "answers": ["абигейл", "эбигейл"],
         "display_answer": "Абигейл",
         "group": "light",
-        "image": "images/Абигейл.jpg"
+        "image": "Абигейл.jpg"
     },
     {
         "question": "Английская гусыня в чепчике, сестра Абигейл.",
         "answers": ["амелия"],
         "display_answer": "Амелия",
         "group": "light",
-        "image": "images/Амелия.jpg"
+        "image": "Амелия.jpg"
     },
 
     # --- ДОБАВЛЯЮТСЯ В РЕЖИМ "ВСЕЗНАЙКА" (+7 персонажей = 20) ---
@@ -128,48 +128,48 @@ CHARACTERS = [
         "answers": ["эдгар"],
         "display_answer": "Эдгар",
         "group": "hard",
-        "image": "images/Дворецкий.jpg"
+        "image": "Дворецкий.jpg"
     },
     {
         "question": "Подвыпивший английский гусь в черном цилиндре.",
         "answers": ["уолдо", "дядя уолдо", "волдо", "дядя волдо"],
         "display_answer": "Дядя Уолдо",
         "group": "hard",
-        "image": "images/Уолдо.jpg"
+        "image": "Уолдо.jpg"
     },
     {
         "question": "Главарь уличной джаз-банды, играющий на трубе.",
         "answers": ["кыш-брысь", "кыш брысь", "кышбрысь", "скэт", "скэт кэт"],
         "display_answer": "Кыш-Брысь",
         "group": "hard",
-        "image": "images/Кыш-брысь.jpg"
+        "image": "Кыш-брысь.jpg"
     },
     {
         "question": "Сиамский джаз-кот, играющий на барабанах палочками.",
         "answers": ["шун-гон", "шун гон", "шунгон"],
         "display_answer": "Шун-Гон",
         "group": "hard",
-        "image": "images/Шун-Гон.jpg"
+        "image": "Шун-Гон.jpg"
     },
     {
         "question": "Английский кот-хиппи, играющий на гитаре.",
         "answers": ["хит", "хит-кот", "хит кот"],
         "display_answer": "Хит",
         "group": "hard",
-        "image": "images/Хит.jpg"
+        "image": "Хит.jpg"
     },
     {
         "question": "Итальянский кот из джаз-банды с аккордеоном.",
         "answers": ["пеппо"],
         "display_answer": "Пеппо",
         "group": "hard",
-        "image": "images/Пеппо.jpg"
+        "image": "Пеппо.jpg"
     },
     {
         "question": "Русский кот из джаз-банды с контрабасом.",
         "answers": ["билли босс", "билли", "билли-босс"],
         "display_answer": "Билли Босс",
         "group": "hard",
-        "image": "images/Билли Босс.jpg"
+        "image": "Билли Босс.jpg"
     }
 ]
