@@ -16,6 +16,19 @@ def get_base64_image(image_path):
         return ""
     with open(image_path, "rb") as img_file:
         return base64.b64encode(img_file.read()).decode()
+import unicodedata
+
+# Умный поиск файла картинки в папке (игнорирует регистр букв и нюансы кириллицы в Linux)
+def find_image_file(target_name):
+    if not target_name:
+        return None
+    if os.path.exists(target_name):
+        return target_name
+    clean_target = unicodedata.normalize("NFC", os.path.basename(target_name)).lower()
+    for fname in os.listdir("."):
+        if unicodedata.normalize("NFC", fname).lower() == clean_target:
+            return fname
+    return None
 
 if "mode" not in st.session_state:
     st.session_state.mode = None
@@ -294,9 +307,9 @@ elif st.session_state.step < len(st.session_state.quiz_list):
             st.button("Следующий персонаж ➔", on_click=next_question)
 
         with img_col:
-            img_path = current_q.get("image", "")
-            if img_path and os.path.exists(img_path):
-                st.image(img_path, width=180)
+            real_img = find_image_file(current_q.get("image", ""))
+            if real_img:
+                st.image(real_img, width=180)
 # ==========================================
 # ЭКРАН 3: ФИНАЛ С РЕАКЦИЯМИ ЛАФАЙЕТА И ТОП-5
 # ==========================================
@@ -325,8 +338,9 @@ else:
         reaction = REACTIONS["perfect"]
         st.success(f"**{reaction['text']}**")
 
-    if os.path.exists(reaction["image"]):
-        st.image(reaction["image"], width=280)
+    real_reaction_img = find_image_file(reaction.get("image", ""))
+    if real_reaction_img:
+        st.image(real_reaction_img, width=280)
 
     if is_top_5(mode, score, total_time) and not st.session_state.record_saved:
         st.divider()
