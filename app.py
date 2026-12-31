@@ -21,7 +21,7 @@ if "mode" not in st.session_state:
     st.session_state.mode = None
 
 # Динамические стили: в меню — светлый кремовый фон, в игре — фото images/фон.jpg + матовая карточка
-bg_image_b64 = get_base64_image("images/фон.jpg")
+bg_image_b64 = get_base64_image("фон.jpg")
 
 if st.session_state.mode is None or not bg_image_b64:
     bg_css = """
